@@ -14,6 +14,6 @@
 > **⚠️ NOT FINANCIAL ADVICE (NFA):** *All intelligence, on-chain whale metrics, token/NFT watchlists, and MEV simulations published by **Troubles Trading Post** are strictly for informational, research, and educational purposes. Cryptocurrencies, pre-release tokens, NFT mints, and mempool operations involve extreme volatility and smart-contract risk. Never risk capital you cannot afford to lose, always verify contract bytecode independently, and enforce strict atomic profit guards.*
 
 <div align="center">
-  <sub>🟢 <b>#00ff66</b> Top 5 Tokens &nbsp;|&nbsp; 🔵 <b>#00f3ff</b> Top 5 NFTs &nbsp;|&nbsp; 🟣 <b>#ff007f</b> Morning Game Plan &nbsp;|&nbsp; 🟣 <b>#bf00ff</b> Risk & Anti-Rug</sub><br>
-  <sub><b>Troubles Trading Post</b> • Automated Daily at <code>0 1 * * * (America/Toronto)</code> • <i>Stay sharp, protect your principal, and trade the data.</i></sub>
+Top 5 Tokens &nbsp;|&nbsp; 🔵 Top 5 NFTs &nbsp;|&nbsp; 🟣  Morning Game Plan &nbsp;|&nbsp; 🟣  Risk & Anti-Rug</sub><br>
+  <b>Troubles Trading Post</b> • Automated Daily (America/Toronto)</code> • <i>Stay sharp, protect your principal, and trade the data.</i>
 </div>
